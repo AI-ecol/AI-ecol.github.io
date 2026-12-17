@@ -1,3 +1,10 @@
 ## Coming soon {.unnumbered}
 
 ...
+
+Python [cheatsheet](https://colab.research.google.com/drive/1hpRnl32yQDLyrNZ0Pg00O_Ag7tkSrBcV?usp=sharing)
+
+[Tutorial](https://colab.research.google.com/drive/1hpRnl32yQDLyrNZ0Pg00O_Ag7tkSrBcV?usp=sharing) : Python tools and main data science libraries. Please make sure you do this before attending the course. Estimated time: 1-2 hours.
+
+
+Intro to data science live demo notebook: https://colab.research.google.com/drive/1c-y_KmrnVnMASyJ_zESgW_ID0B0oHBQD#scrollTo=tU_MVYBaVMSz 

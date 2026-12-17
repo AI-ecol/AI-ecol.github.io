@@ -32,7 +32,7 @@
 </div> 
 
 
-### Introduction tyo machine learning
+### Introduction to machine learning
 
 <br />
 {{< fa user >}} &nbsp;**Author:** [Léo Blondel](https://www.alien.club/)<br/>

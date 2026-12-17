@@ -5,82 +5,83 @@ toc: true
 # Welcome {.unnumbered}
 
 ::: {.callout-note}
-## Pre-registrations for the 2026 session are now closed.
+
+## Pre-registrations for the 2027 session will open on January 4th
+
+You will find the pre-registration form [here](https://www.fondationbiodiversite.fr/en/evenement/frb-cesab-lia-pour-les-ecologues-une-boite-a-outils-2027/).
 
 {{< fa hand-point-right >}}&nbsp; Subscribe to the 
 [FRB-CESAB newsletter](https://www.fondationbiodiversite.fr/en/newsletter/) 
 to stay informed. 
 :::
 
+<br>
+
+This five-day training course, organized by the [FRB-CESAB](https://www.fondationbiodiversite.fr/en/about-the-foundation/le-cesab/) aims to initiate ecologists to AI concepts and tools. The course will be a mix of lectures and hands-on practice based on different data types commonly encountered in ecology. The main objective of the course is to give to the participants the autonomy that will allow them to assess which algorithms are most adapted to their own research questions, where to find them and how to adjust them to the desired question. We won't have the time to explore all types of data and problems you might be confronted to. Have a look at the program below to see whether we will be addressing the topics you are interested in. 
+
+{{< fa warning >}}&nbsp; **DISCLAIMER :** <br>
+This course is aimed at understanding the predictive power of AI algorithms, **NOT** at creating or using AI agents.
+
+Some understanding of Python language is required in order to follow the course contents smoothly. To ensure that all participants have a common baseline, we trust that by registering to the training course, you commit to following the tutorial we made just for you <3 – see the Prerequisites section below.
+
+For any questions, contact camille.coux[at]fondationbiodiversite.fr
 
 
-This five-day training course, organized by the [FRB-CESAB](https://www.fondationbiodiversite.fr/en/about-the-foundation/le-cesab/) aims to initiate ecologists to AI concepts and tools. The course will be a mix of lectures and hands-on practice based on different data types commonly encountered in ecology. The main objective of the course is to give to the participants the autonomy that will allow them to assess which algorithms are most adapted to their own research questions, where to find them and how to adjust them to the desired question. 
-
-For the 2026 edition, Sonia Mai Tieo will join the team to expand the deep learning section. 
-
-Based on last year's feedback, we will be spending less time introducing the Python environment and tools, and trust that you do that on your own using the scrpits we made last year -- see the Prerequisites section below.
-
-
-
+<br>
 
 ## Program {.unnumbered}
 
-**Monday June 1st 2026 – 9:00 am: Introduction and Machine learning**
+**Monday 7 June 2027 – 9:00 am: Introduction and Machine learning**
 
-Presentation of the course and speakers  
+* Presentation of the course and speakers
+* Introduction to AI: historical background
+* Linear and general regression : from a ML perspective
+* Practical concepts and practice
 
-Introduction to AI: historical background  
+<br>
 
-Linear and general regression : from a ML perspective 
+**Tuesday 8 June 2027 – Machine learning 2**
 
-Practical concepts and practice 
+* Dataset selection 
+* Supervised learning : classification, regression, random forest
+* Dimensionality reduction
+* Unsupervised learning : clustering
 
-**Tuesday June 2nd 2026 – Machine learning 2**
+<br>
 
-Dataset selection 
+**Wednesday 9 June 2027 – Practice ML, introduction to Deep Learning**
 
-Supervised learning : classification, regression, random forest
+* Hands on: practice 
+* Deep learning: a history
+* Deep learning: main concepts and practice
 
-Dimensionality reduction
+<br>
 
-Unsupervised learning : clustering
+**Thursday 10 June 2027 – Deep learning: SDMs and LLMs**
 
-**Wednesday June 3rd 2026 – Practice ML, introduction to Deep Learning**
+* CNN: Practice using PlantNet data
+* DL applied to Species Distribution Models
+* DL applied to literature review: LLMs
+* Practice 
 
-Hands on: practice 
+<br>
 
-Deep learning: a history
+**Friday 11 June 2027 – Symbolic AI**
 
-Deep learning: main concepts and practice
+* Introduction 
+* Practice: Designing protected areas in New Caledonia 
+* Practice: Crop rotation planning 
+* Feedback time and conclusion
 
-**Thursday June 4th 2026 – Deep learning: SDMs and LLMs**
-
-CNN: Practice using PlantNet data
-
-DL applied to Species Distribution Models
-
-DL applied to literature review: LLMs
-
-Practice 
-
-**Friday June5th 2026 – Symbolic AI**
-
-Introduction 
-
-Practice: Designing protected areas in New Caledonia 
-
-Practice: Crop rotation planning 
-
-Feedback time and conclusion 
+<br>
 
 ## Prerequisites {.unnumbered}
 
 You must have a strong programming background, at least in R. 
 
-Familiarity with Python is preferred, but not mandatory. In fact, to make sure that we all start on similar bases, we require that you follow [this tutorial we made just for you <3](https://colab.research.google.com/drive/1hpRnl32yQDLyrNZ0Pg00O_Ag7tkSrBcV?usp=sharing) **before attending the training course**.
+Familiarity with Python is required. To ensure common bases, we trust you to follow [this tutorial we made just for you <3](https://colab.research.google.com/drive/1hpRnl32yQDLyrNZ0Pg00O_Ag7tkSrBcV?usp=sharing) **before attending the training course**.
 
 You don't need to remember all of this by heart and you can go back to this at any time during the training course (and any other time too).
-
 
 If you think you need a Python refresher, you can also have a look at these fun interactive tutorials: 
 
@@ -89,29 +90,17 @@ If you think you need a Python refresher, you can also have a look at these fun 
 Under the “Learn the basics”, we recommend the following pages:
 
 •	Hello, World!
-
 •	Variables and Types
-
 •	Lists
-
 •	Basic Operators
-
 •	String Formatting
-
 •	Basic String Operations
-
 •	Conditions
-
 •	Loops
-
 •	Functions
-
 •	Classes and Objects
-
 •	Dictionaries
-
 •	Modules and Packages
-
 •	Input and Output
 
 
@@ -127,11 +116,11 @@ All the material used in this training course (slides, data, exercises) is avail
 
 ## Acknowledgements
 
-Thanks to Sakina Ayata for comments and advice in the set-up of this training course, to Nicolas Casajus for constant conceptual and technical support. Thanks to Maija Miikkola and Maud Calmet for all the logistical and administrative help, and to Violette Silve for the visual support on the FRB website.
+This training course is coordinated by Camille Coux. Course contents were produced by authors listed on this page for the 2027 edition, and built upon previous contributions also including the work of Benjamin Bourel, Titouan Lorieul, Diego Marcos and Pablo Ubilla. Thanks to Sakina Ayata for comments and advice in the early stages of the set-up of this training course, Nicolas Casajus for constant conceptual and technical support, Romain Frelat for backup, Maija Miikkola and Maud Calmet for all the logistical and administrative help, and to Violette Silve for the communication support.
 
 ## Citation {.unnumbered}
 
-> Blondel L, Bourel B, Challand M, Coux C, Justeau-Allaire D, Frelat R, Marcos D, Servajean M, Tieo S.M., Tresson P., Ubilla P. (2026) AI for ecologists: a toolkit for beginners. An FRB-CESAB training course. URL: <https://ai-ecol.github.io/>
+> Blondel L, Challand M, Coux C, Justeau-Allaire D, Marcos D, Servajean M, Tieo S.M., Tresson P. (2027) AI for ecologists: a toolkit for beginners. An FRB-CESAB training course. URL: <https://ai-ecol.github.io/>
 
 
 ## Contributions {.unnumbered}
