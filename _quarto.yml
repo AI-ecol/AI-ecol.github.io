@@ -38,20 +38,20 @@ book:
           url: "https://www.biodiversitydynamics.fr"
 
 
-    - name: "Diego Marcos"
-      orcid: "0000-0001-5607-4445"
-      url: "https://orcid.org/0000-0001-5607-4445"
-      affiliations: 
-        - name: INRIA, Université Montpellier
-          url: "https://sites.google.com/view/diego-marcos/home"
+    # - name: "Diego Marcos"
+    #   orcid: "0000-0001-5607-4445"
+    #   url: "https://orcid.org/0000-0001-5607-4445"
+    #   affiliations: 
+    #     - name: INRIA, Université Montpellier
+    #       url: "https://sites.google.com/view/diego-marcos/home"
 
           
-    # - name: "Maximilien Servajean"
-    #   orcid: "0000-0002-9426-2583"
-    #   url: "https://orcid.org/0000-0002-9426-2583"
-    #   affiliations: 
-    #     - name: LIRMM, CNRS, Montpellier
-    #       url: "https://maximiliense.github.io/"
+    - name: "Maximilien Servajean"
+      orcid: "0000-0002-9426-2583"
+      url: "https://orcid.org/0000-0002-9426-2583"
+      affiliations: 
+        - name: LIRMM, CNRS, Montpellier
+          url: "https://maximiliense.github.io/"
           
           
     - name: "Paul Tresson"
@@ -62,12 +62,12 @@ book:
           url: "https://amap.cirad.fr/fr/index.php"
 
 
-    - name: "Pablo Ubilla"
-      orcid: "0009-0003-9048-1767"
-      url: "https://orcid.org/0009-0003-9048-1767"
-      affiliations: 
-        - name: INRIA, Montpellier
-          url: "https://pabloubilla.github.io/"
+    # - name: "Pablo Ubilla"
+    #   orcid: "0009-0003-9048-1767"
+    #   url: "https://orcid.org/0009-0003-9048-1767"
+    #   affiliations: 
+    #     - name: INRIA, Montpellier
+    #       url: "https://pabloubilla.github.io/"
 
           
 
