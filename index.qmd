@@ -89,19 +89,19 @@ If you think you need a Python refresher, you can also have a look at these fun 
 
 Under the “Learn the basics”, we recommend the following pages:
 
-•	Hello, World!
-•	Variables and Types
-•	Lists
-•	Basic Operators
-•	String Formatting
-•	Basic String Operations
-•	Conditions
-•	Loops
-•	Functions
-•	Classes and Objects
-•	Dictionaries
-•	Modules and Packages
-•	Input and Output
+•	Hello, World! <br>
+•	Variables and Types<br>
+•	Lists<br>
+•	Basic Operators<br>
+•	String Formatting<br>
+•	Basic String Operations<br>
+•	Conditions<br>
+•	Loops<br>
+•	Functions<br>
+•	Classes and Objects<br>
+•	Dictionaries<br>
+•	Modules and Packages<br>
+•	Input and Output<br>
 
 
 Each section allows you to interact with a built-in Python console where you can copy/paste and edit the commands. The sections end with a small exercise, which we recommend you do. You may navigate from one section to the other by clicking on the “next tutorial” button (you don’t have to take the test – but are welcome to if you enjoy it)
