@@ -4,7 +4,7 @@
     "href": "index.html",
     "title": "AI for ecologists: a toolkit",
     "section": "",
-    "text": "Welcome\nThis five-day training course, organized by the FRB-CESAB aims to initiate ecologists to AI concepts and tools. The course will be a mix of lectures and hands-on practice based on different data types commonly encountered in ecology. The main objective of the course is to give to the participants the autonomy that will allow them to assess which algorithms are most adapted to their own research questions, where to find them and how to adjust them to the desired question.\nFor the 2026 edition, Sonia Mai Tieo will join the team to expand the deep learning section.\nBased on last year’s feedback, we will be spending less time introducing the Python environment and tools, and trust that you do that on your own using the scrpits we made last year – see the Prerequisites section below.",
+    "text": "Welcome\nThis five-day training course, organized by the FRB-CESAB aims to initiate ecologists to AI concepts and tools. The course will be a mix of lectures and hands-on practice based on different data types commonly encountered in ecology. The main objective of the course is to give to the participants the autonomy that will allow them to assess which algorithms are most adapted to their own research questions, where to find them and how to adjust them to the desired question. We won’t have the time to explore all types of data and problems you might be confronted to. Have a look at the program below to see whether we will be addressing the topics you are interested in.\nDISCLAIMER :  This course is aimed at understanding the predictive power of AI algorithms, NOT at creating or using AI agents.\nSome understanding of Python language is required in order to follow the course contents smoothly. To ensure that all participants have a common baseline, we trust that by registering to the training course, you commit to following the tutorial we made just for you &lt;3 – see the Prerequisites section below.\nFor any questions, contact camille.coux[at]fondationbiodiversite.fr",
     "crumbs": [
       "Welcome"
     ]
@@ -14,7 +14,7 @@
     "href": "index.html#program",
     "title": "AI for ecologists: a toolkit",
     "section": "Program",
-    "text": "Program\nMonday June 1st 2026 – 9:00 am: Introduction and Machine learning\nPresentation of the course and speakers\nIntroduction to AI: historical background\nLinear and general regression : from a ML perspective\nPractical concepts and practice\nTuesday June 2nd 2026 – Machine learning 2\nDataset selection\nSupervised learning : classification, regression, random forest\nDimensionality reduction\nUnsupervised learning : clustering\nWednesday June 3rd 2026 – Practice ML, introduction to Deep Learning\nHands on: practice\nDeep learning: a history\nDeep learning: main concepts and practice\nThursday June 4th 2026 – Deep learning: SDMs and LLMs\nCNN: Practice using PlantNet data\nDL applied to Species Distribution Models\nDL applied to literature review: LLMs\nPractice\nFriday June5th 2026 – Symbolic AI\nIntroduction\nPractice: Designing protected areas in New Caledonia\nPractice: Crop rotation planning\nFeedback time and conclusion",
+    "text": "Program\nMonday 7 June 2027 – 9:00 am: Introduction and Machine learning\n\nPresentation of the course and speakers\nIntroduction to AI: historical background\nLinear and general regression : from a ML perspective\nPractical concepts and practice\n\n\nTuesday 8 June 2027 – Machine learning 2\n\nDataset selection\nSupervised learning : classification, regression, random forest\nDimensionality reduction\nUnsupervised learning : clustering\n\n\nWednesday 9 June 2027 – Practice ML, introduction to Deep Learning\n\nHands on: practice\nDeep learning: a history\nDeep learning: main concepts and practice\n\n\nThursday 10 June 2027 – Deep learning: SDMs and LLMs\n\nCNN: Practice using PlantNet data\nDL applied to Species Distribution Models\nDL applied to literature review: LLMs\nPractice\n\n\nFriday 11 June 2027 – Symbolic AI\n\nIntroduction\nPractice: Designing protected areas in New Caledonia\nPractice: Crop rotation planning\nFeedback time and conclusion",
     "crumbs": [
       "Welcome"
     ]
@@ -24,7 +24,7 @@
     "href": "index.html#prerequisites",
     "title": "AI for ecologists: a toolkit",
     "section": "Prerequisites",
-    "text": "Prerequisites\nYou must have a strong programming background, at least in R.\nFamiliarity with Python is preferred, but not mandatory. In fact, to make sure that we all start on similar bases, we require that you follow this tutorial we made just for you &lt;3 before attending the training course.\nYou don’t need to remember all of this by heart and you can go back to this at any time during the training course (and any other time too).\nIf you think you need a Python refresher, you can also have a look at these fun interactive tutorials:\n  https://www.learnpython.org/\nUnder the “Learn the basics”, we recommend the following pages:\n• Hello, World!\n• Variables and Types\n• Lists\n• Basic Operators\n• String Formatting\n• Basic String Operations\n• Conditions\n• Loops\n• Functions\n• Classes and Objects\n• Dictionaries\n• Modules and Packages\n• Input and Output\nEach section allows you to interact with a built-in Python console where you can copy/paste and edit the commands. The sections end with a small exercise, which we recommend you do. You may navigate from one section to the other by clicking on the “next tutorial” button (you don’t have to take the test – but are welcome to if you enjoy it)\nWe will not control whether you followed any of these tutorials, but trust that you will to collectively ensure the group has a common base to start from.",
+    "text": "Prerequisites\nYou must have a strong programming background, at least in R.\nFamiliarity with Python is required. To ensure common bases, we trust you to follow this tutorial we made just for you &lt;3 before attending the training course.\nYou don’t need to remember all of this by heart and you can go back to this at any time during the training course (and any other time too).\nIf you think you need a Python refresher, you can also have a look at these fun interactive tutorials:\n  https://www.learnpython.org/\nUnder the “Learn the basics”, we recommend the following pages:\n• Hello, World! • Variables and Types • Lists • Basic Operators • String Formatting • Basic String Operations • Conditions • Loops • Functions • Classes and Objects • Dictionaries • Modules and Packages • Input and Output\nEach section allows you to interact with a built-in Python console where you can copy/paste and edit the commands. The sections end with a small exercise, which we recommend you do. You may navigate from one section to the other by clicking on the “next tutorial” button (you don’t have to take the test – but are welcome to if you enjoy it)\nWe will not control whether you followed any of these tutorials, but trust that you will to collectively ensure the group has a common base to start from.",
     "crumbs": [
       "Welcome"
     ]
@@ -44,7 +44,7 @@
     "href": "index.html#acknowledgements",
     "title": "AI for ecologists: a toolkit",
     "section": "Acknowledgements",
-    "text": "Acknowledgements\nThanks to Sakina Ayata for comments and advice in the set-up of this training course, to Nicolas Casajus for constant conceptual and technical support. Thanks to Maija Miikkola and Maud Calmet for all the logistical and administrative help, and to Violette Silve for the visual support on the FRB website.",
+    "text": "Acknowledgements\nThis training course is coordinated by Camille Coux. Course contents were produced by authors listed on this page for the 2027 edition, and built upon previous contributions also including the work of Benjamin Bourel, Titouan Lorieul, Diego Marcos and Pablo Ubilla. Thanks to Sakina Ayata for comments and advice in the early stages of the set-up of this training course, Nicolas Casajus for constant conceptual and technical support, Romain Frelat for backup, Maija Miikkola and Maud Calmet for all the logistical and administrative help, and to Violette Silve for the communication support.",
     "crumbs": [
       "Welcome"
     ]
@@ -54,7 +54,7 @@
     "href": "index.html#citation",
     "title": "AI for ecologists: a toolkit",
     "section": "Citation",
-    "text": "Citation\n\nBlondel L, Bourel B, Challand M, Coux C, Justeau-Allaire D, Frelat R, Marcos D, Servajean M, Tieo S.M., Tresson P., Ubilla P. (2026) AI for ecologists: a toolkit for beginners. An FRB-CESAB training course. URL: https://ai-ecol.github.io/",
+    "text": "Citation\n\nBlondel L, Challand M, Coux C, Justeau-Allaire D, Marcos D, Servajean M, Tieo S.M., Tresson P. (2027) AI for ecologists: a toolkit for beginners. An FRB-CESAB training course. URL: https://ai-ecol.github.io/",
     "crumbs": [
       "Welcome"
     ]
@@ -94,7 +94,7 @@
     "href": "chapters/day1_courses_pdf.html",
     "title": "Day 1",
     "section": "",
-    "text": "Introduction: AI SF & Ethics\n   Author: Léo Blondel   Slides: https://ai-ecol.github.io/chapters/2026_day1_1_intro_AI_SF_Ethics.pdf\n\n\n\n\n\n\n\nHistorical background\n   Author: Dimitri Justeau-Allaire   Slides: https://ai-ecol.github.io/chapters/2026_day1_2_historical_background.pdf\n\n\n\n\n\n\nIntroduction tyo machine learning\n   Author: Léo Blondel   Slides: https://ai-ecol.github.io/chapters/2026_day1_3_intro_machine_learning.pdf",
+    "text": "Introduction: AI SF & Ethics\n   Author: Léo Blondel   Slides: https://ai-ecol.github.io/chapters/2026_day1_1_intro_AI_SF_Ethics.pdf\n\n\n\n\n\n\n\nHistorical background\n   Author: Dimitri Justeau-Allaire   Slides: https://ai-ecol.github.io/chapters/2026_day1_2_historical_background.pdf\n\n\n\n\n\n\nIntroduction to machine learning\n   Author: Léo Blondel   Slides: https://ai-ecol.github.io/chapters/2026_day1_3_intro_machine_learning.pdf",
     "crumbs": [
       "Courses",
       "Day 1"
@@ -204,7 +204,7 @@
     "href": "chapters/coming-soon.html",
     "title": "Coming soon",
     "section": "",
-    "text": "…",
+    "text": "…\nPython cheatsheet\nTutorial : Python tools and main data science libraries. Please make sure you do this before attending the course. Estimated time: 1-2 hours.\nIntro to data science live demo notebook: https://colab.research.google.com/drive/1c-y_KmrnVnMASyJ_zESgW_ID0B0oHBQD#scrollTo=tU_MVYBaVMSz",
     "crumbs": [
       "Resources",
       "Coming soon"
